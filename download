@@ -1,10 +1,7 @@
-**/node_modules
-**/dist
-**/__pycache__
-**/.env
-.git
-deploy/docker/certs
-submission
-docs
-*.zip
-*.pdf
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+tests/
