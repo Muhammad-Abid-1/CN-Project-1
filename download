@@ -1,22 +1,10 @@
-# dependencies / builds
-node_modules/
-frontend/dist/
-__pycache__/
-*.pyc
-venv/
-.venv/
-.pytest_cache/
-
-# secrets - never commit
-.env
-*.env
-!*.env.example
-deploy/config.env
-*.key
-*.pem
-deploy/docker/certs/
-
-# artefacts
-*.pcap
+**/node_modules
+**/dist
+**/__pycache__
+**/.env
+.git
+deploy/docker/certs
+submission
+docs
 *.zip
-*.db
+*.pdf
